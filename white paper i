@@ -1,0 +1,393 @@
+Introduction 
+
+The Question
+
+When an Instagram ad shows someone a product they were just looking at, they might have two questions at once. How did Instagram know I wanted this, and how much does it cost? My study asks how people express privacy concerns, trust, and discomfort in public comments on personalized Instagram ads. I also ask whether people who raise privacy concerns in a comment express interest in buying the product or reluctance to buy it in that same comment.
+
+For someone managing a brand’s Instagram account, those two questions call for different responses. A reply about the price might help someone decide whether to buy the product while leaving their concern about tracking unanswered. Even counting the comment as engagement tells the brand very little about what caught the person’s attention. Reading the whole comment makes it possible to see which parts of the ad people respond to and where their reactions can overlap. -->
+
+What Earlier Studies Found
+
+One reason an ad can feel useful and uncomfortable at the same time is that the information that makes a recommendation relevant can also feel personal. Buts (2021) discusses how digital advertising uses profiles to tailor messages and raises questions about how much control users have over that process. From the perspective of the platform, Malthouse et al. (2019) used online grocery data to examine how to balance revenue from sponsored recommendations with the usefulness of those recommendations to shoppers. A recommendation that fits a shopper’s interests still leaves open the question of how that shopper feels about the information used to select it.
+
+Aguirre et al. (2015) examined that question by looking at how companies collected information. When companies collected data openly, greater personalization encouraged people to click on ads. When people discovered that a company had collected information without their knowledge, they felt more vulnerable and were less likely to click. The researchers also found that placing an ad on a trusted website could ease that reaction. Their findings give me a reason to pay attention to whom a commenter trusts, especially when the platform showing the ad and the company selling the product are different.
+
+Tangari et al. (2026) looked more closely at trust in social media advertising. Across three experiments, people who trusted the information in an ad reported stronger purchase intentions and a greater willingness to pay. Awareness of tracking strengthened the relationship between trust and those responses. A related study by Baek et al. (2026) examined how disclosing the use of AI in charitable advertising affected ad credibility and donation intentions. That disclosure concerned who or what created the message. My study focuses on a different question a viewer might ask about an ad, which is why it reached them in particular.
+
+These studies help explain what happens when researchers ask people to evaluate an ad or measure whether they click on it. Instagram comments offer a chance to see which concerns people bring up on their own. Someone might describe an ad as annoying because they keep seeing it, for example, without saying anything about how their information was collected. Keeping perceived intrusiveness and privacy concern separate lets me describe that difference. -->
+
+The Theory
+
+I use trust transfer theory to understand how commenters connect the source of an ad with the claims it makes. Stewart (2003) explains how people can extend trust from a familiar source to a less familiar one when they see a connection between the two. On Instagram, someone who has never ordered from a brand might take its product claims more seriously after seeing a recommendation from someone they already trust.
+
+Based on this theory, I expect some commenters to explain their willingness to try a product by referring to a source they trust. I also expect that the target of a privacy complaint will matter. Someone might question Instagram’s use of browsing activity while still expressing confidence in the seller. If I treated every concern about tracking as a rejection of the product, I would miss that combination.
+
+I look for connections that commenters make in their own words. A question about shipping alone gives me no basis to say that someone trusts Instagram. Likewise, a comment that leaves out privacy tells me only that the person did not mention it. The comments can show which reactions appear together, but they cannot establish whether trust transferred, whether tracking caused a reaction, or whether anyone completed a purchase. -->
+
+Research Questions and Hypotheses
+
+ RQ1. How do commenters express privacy concerns, trust or distrust, and perceived intrusiveness on Instagram ads that identify tracking as a basis for personalization? 
+
+RQ2. When an individual comment expresses a privacy concern, how often does it also express purchase interest, reluctance to buy, both, or neither? 
+
+Methods
+
+quarto render --to html && open docs/02-methods.html
+
+ 
+
+Unit of Analysis
+
+The unit of analysis for this study was one individual social media comment, including its original text and emojis. Each comment was treated as a separate observation, regardless of its length or the number of opinions expressed. I chose to analyze individual comments because I wanted to examine whether privacy concerns, trust, perceived intrusiveness, and purchase interest appeared together within the same comment. Comments containing multiple sentences were kept together to preserve their original meaning and context. If an individual left multiple comments, each comment was treated as a separate observation. 
+
+Data Source
+
+The data for this study came from publicly accessible Instagram and Facebook posts collected during the Fall 2026 semester. The posts included advertisements and promotional content from companies such as ChatGPT, Disney Plus, Yelp, Fanta, IPSY, and Capital One. These posts provided a variety of products and services that allowed me to examine how consumers responded to different types of advertising.  My original sampling criteria focused on English-language, top-level comments from advertisements that disclosed the use of tracking for personalization. However, as the research progressed, the sample expanded to include advertisements and promotional posts from both Instagram and Facebook. Tracking disclosures were not consistently documented across every advertisement. Because of this, my research focused on what commenters expressed about their experiences with advertising without assuming that tracking had occurred.  My exclusion criteria included comments posted by advertisers, unrelated automated solicitations, and comments that could not be interpreted in English. Comments that did not express privacy concerns were still eligible for the study because they helped determine how frequently these concerns appeared throughout the sample. 
+
+Sample
+
+I used a nonprobability convenience sampling method to collect publicly available social media comments. My original sampling plan was to collect 100 comments from five advertisements, with 20 comments from each advertisement. However, my final dataset consisted of 71 comments collected from multiple Instagram and Facebook posts.  Each comment was assigned an anonymous identification number ranging from C01 to C71. This allowed me to organize the comments and keep track of individual observations without including usernames or other identifying information in my analysis.  The number of comments collected from each advertisement varied depending on the available material. Additionally, Instagram and Facebook influence the order in which comments appear, which may have affected the comments available during collection. Comments that were deleted or hidden before collection were also unavailable for analysis. Because of these limitations, the findings of this study cannot be generalized to all social media users. 
+
+The Codebook
+
+I developed my codebook using my research questions, previous research on personalized advertising, and patterns I observed while reviewing social media comments. Throughout the development of my codebook, I worked on creating definitions that would allow me to consistently identify different consumer reactions. The codebook consisted of four nominal variables that were coded independently for each comment.  Privacy Concern measured whether a commenter expressed concern, discomfort, or acceptance regarding the collection and use of personal information for advertising purposes. This included comments referencing online tracking, personal information, and data collection.  Trust in Advertising Information measured whether a commenter expressed confidence or distrust in the accuracy, credibility, or reliability of the information presented in an advertisement. This included statements suggesting that an advertisement was truthful, misleading, or deceptive.  Perceived Intrusiveness measured whether a commenter viewed an advertisement as unwanted, repetitive, disruptive, or welcomed its presence. This variable helped distinguish general concerns about advertising from concerns specifically related to personal information.  Purchase Interest or Reluctance measured whether a commenter expressed an interest in purchasing a product or service, hesitation about purchasing, or an unwillingness to purchase. This included comments discussing affordability, intentions to purchase, and reasons for avoiding a product.  Each variable was assigned one of five numerical codes. - 0 = No position expressed - 1 = First defined position - 2 = Opposing position - 3 = Both positions expressed - 9 = Unclear or unresolved position The numerical values represented categories rather than the intensity of a person's opinion. Each variable was evaluated separately to avoid making assumptions about one response based on another. For example, a commenter could express interest in purchasing a product while also expressing concerns about how their personal information was collected. The full codebook is included in Appendix A. 
+
+Cases That Did Not Fit
+
+Throughout the coding process, I encountered several comments that were difficult to categorize because their meanings were unclear or they expressed multiple opinions. These comments helped me identify areas where my coding definitions needed clarification.  For example, one commenter mentioned government trackers and cookies without clearly expressing whether they were concerned about tracking. I assigned this comment a privacy concern code of 9 because the comment referenced tracking, but the individual's position was unclear.  Another challenge involved comments that praised the creativity or quality of an advertisement. Although these comments were positive, they did not necessarily indicate that the commenter trusted the information presented or intended to purchase the product. During my initial coding, I assigned these variables a code of 0 unless the commenter explicitly expressed a relevant opinion.  In another example, a commenter explained that the product they received was different from the product shown in the advertisement. I assigned this comment a trust code of 2 because the commenter questioned the accuracy of the advertisement. However, I assigned purchase interest a code of 0 because the commenter did not express whether they intended to purchase the product again.  One commenter also expressed an interest in booking a service but explained that they could not afford it. I assigned this comment a purchase interest code of 3 because it contained both an interest in purchasing and a financial barrier to doing so.  These examples helped me recognize the importance of evaluating each variable independently and avoiding assumptions about a commenter's personal beliefs or intentions.
+
+Preparing the Data
+
+I organized my collected comments in Microsoft Excel, with each row representing an individual comment. The spreadsheet contained six columns, including the comment identification number, the original comment, privacy concern, trust in advertising information, perceived intrusiveness, and purchase interest.  After organizing the spreadsheet, I imported the CSV file into R using the tidyverse package. I used the clean_names() function to standardize the column names and the glimpse() function to examine the structure of the dataset and verify that the variables were imported correctly.  The original spreadsheet contained 100 available rows, but only 71 contained collected comments. The 29 unused rows were excluded from the analysis dataset. One comment, C05, contained missing coding values that were recovered from the original pilot coding table. The remaining coding values were checked to ensure that they followed the categories established in the codebook.  Comments containing zeros across all four variables were retained because they represented valid observations. Removing these comments would have exaggerated how frequently privacy concerns, trust, perceived intrusiveness, and purchase interest appeared throughout the sample. The completed dataset was organized for statistical analysis and the creation of tables and figures in R. 
+
+Reliability
+
+I was the only coder responsible for collecting and coding the comments throughout this study. I conducted a pilot using ten comments to evaluate the clarity of my coding definitions and identify any difficulties in applying the codebook.  To evaluate the stability of my coding decisions, I coded the same ten pilot comments on two separate occasions. Each comment was evaluated across four variables, resulting in 40 coding decisions during each round. I compared the original coding decisions with the second set of codes and calculated the percentage of agreement for each variable by dividing the number of matching decisions by the total number of decisions and multiplying by 100.  The overall percentage of agreement was 67.5%, with 27 out of 40 coding decisions remaining consistent. Privacy concern had the highest percentage of agreement at 90%, followed by perceived intrusiveness and purchase interest at 70% each. Trust in advertising information had the lowest percentage of agreement at 40%.  Trust was the most challenging variable to interpret consistently because positive reactions toward an advertisement did not always indicate trust in the information being presented. For example, a commenter could appreciate the creativity of an advertisement without expressing whether they believed its claims. This distinction created some inconsistency between my two rounds of coding.  The stability check showed that some variables were easier to interpret consistently than others. The lower agreement for trust in advertising information suggests that this variable could benefit from more specific coding definitions in future research. Additionally, because I was the only coder throughout this study, I was unable to determine whether another researcher would have interpreted the comments in the same way. This represents a limitation of my research. 
+
+# Results
+
+```{r}
+#| label: results-setup
+#| include: false
+library(ggplot2)
+path <- if (file.exists("data/comments.csv")) "data/comments.csv" else "../data/comments.csv"
+dat <- read.csv(path)
+fields <- c("privacy_concern", "ad_information_trust", "perceived_intrusiveness", "purchase_interest")
+codes <- c(0, 1, 2, 3, 9)
+stopifnot(!anyDuplicated(dat$id), all(unlist(dat[fields]) %in% codes))
+n_all <- nrow(dat)
+freq <- vapply(dat[fields], function(z) as.integer(table(factor(z, levels=codes))), integer(5))
+dimnames(freq) <- list(c("No position", "First position", "Opposing position", "Both", "Unclear"),
+                       c("Privacy", "Trust", "Intrusiveness", "Purchase"))
+share <- function(n) sprintf("%d (%.1f%%)", n, 100*n/n_all)
+pct3 <- function(x) sprintf("%.3f", x)
+```
+
+## Descriptive Statistics
+
+I analyzed `r n_all` comments. @tbl-counts shows how often each position appeared across the four variables. Each comment contributed one code to each column. A comment could address several topics, so the same comment can appear in more than one column.
+
+```{r}
+#| label: tbl-counts
+#| tbl-cap: "Counts by coding category. Each column includes all sampled comments."
+knitr::kable(freq, row.names = TRUE)
+```
+
+The first position in each column represents privacy concern, trust, perceived intrusion, or purchase interest, respectively. The opposing positions represent acceptance of data use, distrust, welcoming the ad, or reluctance to buy. I kept comments with unclear wording separate from comments that did not address a topic.
+
+For privacy, `r share(freq[1,1])` comments expressed no position, `r share(freq[2,1])` expressed concern, and `r share(freq[5,1])` had an unclear position. The comment that expressed privacy concern was also the only one that described the ad as intrusive. The remaining `r share(freq[1,3])` comments expressed no position on intrusiveness.
+
+More comments questioned the accuracy of advertising information than endorsed it. Of the full sample, `r share(freq[3,2])` expressed distrust and `r share(freq[2,2])` expressed trust. Another `r share(freq[5,2])` had an unclear position, while `r share(freq[1,2])` did not address credibility.
+
+## Figures
+
+@fig-topics compares how often comments took a clear position on each topic. I included comments expressing both sides of a topic and excluded unclear positions from the bars.
+
+```{r}
+#| label: fig-topics
+#| fig-cap: "Comments expressing a clear position on each topic. Categories can overlap."
+#| fig-alt: "Horizontal bars show purchase decisions most often, followed by trust. Privacy concern and intrusiveness are tied for the lowest count."
+#| fig-width: 6.4
+#| fig-height: 3
+bars <- function(labels, values, color) {
+  b <- data.frame(topic=factor(labels, levels=rev(labels)), count=as.numeric(values))
+  ggplot(b, aes(x=count, y=topic)) +
+    geom_col(fill=color, width=0.62) +
+    geom_text(aes(label=count), hjust=-0.35, size=3.8) +
+    scale_x_continuous(expand=expansion(mult=c(0,0.16))) +
+    labs(x="Number of comments", y=NULL) +
+    theme_minimal(base_size=11) +
+    theme(panel.grid.major.y=element_blank(), panel.grid.minor=element_blank())
+}
+clear_n <- colSums(freq[2:4, , drop=FALSE])
+bars(c("Purchase decision","Trust in ad claims","Privacy","Intrusiveness"),
+     clear_n[c(4,2,1,3)], "#146B70")
+```
+
+Purchase decisions appeared in `r clear_n[4]` comments, followed by trust or distrust in `r clear_n[2]`. Privacy and intrusiveness each appeared in `r clear_n[1]` comment.
+
+@fig-purchase separates comments expressing interest from those expressing reluctance or both positions.
+
+```{r}
+#| label: fig-purchase
+#| fig-cap: "Purchase positions among all sampled comments."
+#| fig-alt: "Most comments express no purchase position. Reluctance alone is more frequent than interest alone. One comment expresses both."
+#| fig-width: 6.4
+#| fig-height: 3
+bars(c("No position","Reluctance only","Interest only","Both"),
+     freq[c(1,3,2,4),4], "#365689")
+```
+
+Of all comments, `r share(freq[1,4])` expressed no purchase position. Reluctance alone appeared in `r share(freq[3,4])`, interest alone in `r share(freq[2,4])`, and both positions in `r share(freq[4,4])`.
+
+## The Test
+
+For RQ2, I compared comments expressing privacy concern with comments that took no position on privacy. I excluded C01 from this comparison because its privacy position was unclear. I kept all four observed purchase categories separate.
+
+```{r}
+#| label: privacy-test
+#| include: false
+test_data <- subset(dat, privacy_concern %in% c(0,1))
+stopifnot(all(test_data$purchase_interest %in% 0:3))
+tab <- with(test_data, table(
+  factor(privacy_concern, levels=0:1, labels=c("No position","Concern")),
+  factor(purchase_interest, levels=0:3, labels=c("Neither","Interest","Reluctance","Both"))
+))
+exact <- fisher.test(tab)
+pear <- suppressWarnings(chisq.test(tab, correct=FALSE))
+cramer <- sqrt(as.numeric(pear$statistic)/(sum(tab)*min(dim(tab)-1)))
+```
+
+```{r}
+#| label: tbl-joint
+#| tbl-cap: "Purchase position by privacy position, excluding the unresolved privacy case."
+knitr::kable(matrix(as.integer(tab), nrow=2, dimnames=unname(dimnames(tab))), row.names=TRUE)
+```
+
+As shown in @tbl-joint, the only comment expressing privacy concern, C08, expressed neither interest nor reluctance. All `r sum(tab[1,2:4])` comments expressing a purchase position came from the group that took no position on privacy.
+
+Because `r sum(pear$expected < 5)` of the `r length(tab)` expected cell counts were below five, I used a two-sided Fisher's exact test for the p-value. The test did not detect an association in the `r sum(tab)` eligible comments (*p* = `r pct3(exact$p.value)`). Fisher's exact test has no degrees of freedom. The corresponding Pearson statistic was $\chi^2$(`r as.integer(pear$parameter)`) = `r pct3(pear$statistic)`, with Cramér's *V* = `r pct3(cramer)`. The chi-square approximation was unreliable given the sparse counts.
+
+## Qualitative Themes
+
+**Questions about how an ad reached the viewer.** C08 described seeing repeated escape room ads after a single search. The commenter objected to the use of search history and said the ads interrupted videos. C01 also mentioned trackers and cookies, although the wording left the commenter's opinion unclear.
+
+**Praise for the ad and plans to buy.** C03 praised the design of a poster and described spending several minutes looking at it. The comment made no mention of buying anything. C04 also praised the ad and went on to say that the commenter planned to book.
+
+**Checking claims against personal experience.** C07 described receiving a case that looked different from the one advertised and called the presentation misleading. C09 reported checking the booking page, confirming the advertised group discount, and deciding to book for a team.
+
+**Price as a barrier.** C10 expressed a desire to book while explaining that the cost was out of reach. C47 tied a decision about renewing a subscription to whether the company lowered its price.
+# Discussion
+
+```{r}
+#| label: discussion-checks
+#| include: false
+discussion_path <- if (file.exists("data/comments.csv")) "data/comments.csv" else "../data/comments.csv"
+responses <- read.csv(discussion_path)
+eligible <- subset(responses, privacy_concern %in% c(0,1))
+joint <- with(eligible, table(privacy_concern, purchase_interest))
+exact_p <- fisher.test(joint)$p.value
+chi <- suppressWarnings(chisq.test(joint, correct = FALSE))
+effect <- sqrt(as.numeric(chi$statistic) / (sum(joint) * min(dim(joint)-1)))
+pilot_check <- read.csv(text = "id,variable,first,second
+C01,privacy,9,9
+C01,trust,0,0
+C01,intrusiveness,0,2
+C01,purchase,0,0
+C02,privacy,0,0
+C02,trust,0,2
+C02,intrusiveness,0,0
+C02,purchase,0,0
+C03,privacy,0,0
+C03,trust,0,1
+C03,intrusiveness,0,0
+C03,purchase,0,3
+C04,privacy,0,0
+C04,trust,0,2
+C04,intrusiveness,0,0
+C04,purchase,1,1
+C05,privacy,0,0
+C05,trust,0,1
+C05,intrusiveness,0,0
+C05,purchase,0,2
+C06,privacy,0,0
+C06,trust,0,1
+C06,intrusiveness,0,0
+C06,purchase,0,1
+C07,privacy,0,0
+C07,trust,2,2
+C07,intrusiveness,0,2
+C07,purchase,0,0
+C08,privacy,1,2
+C08,trust,0,0
+C08,intrusiveness,1,2
+C08,purchase,0,0
+C09,privacy,0,0
+C09,trust,1,1
+C09,intrusiveness,0,0
+C09,purchase,1,1
+C10,privacy,0,0
+C10,trust,0,1
+C10,intrusiveness,0,0
+C10,purchase,3,3")
+agreement_pct <- function(variable_name) {
+  rows <- pilot_check[pilot_check$variable == variable_name, ]
+  sprintf("%.0f%%", 100 * mean(rows$first == rows$second))
+}
+```
+
+## Answering the Question
+
+In my sample, commenters questioned advertising claims more often than they endorsed them, and the only comment that raised a clear privacy concern also described the ad as intrusive without saying whether the person wanted to buy anything. That last detail matters for my second research question. The commenter objected to how the ad reached them, but I could not tell how they felt about the product itself.
+
+The escape room comment (C08) helped me see the difference. The commenter described searching for an escape room once and then seeing ads that interrupted their videos. They specifically objected to the use of their search history. I could see why they felt uncomfortable, but I had no reason to count that discomfort as a decision against booking an escape room. The same distinction applies to the rest of the sample. People who left privacy out of their comments may still have had concerns about tracking.
+
+I expected trust in a familiar source to help explain why someone might believe an ad or consider an offer. Stewart’s (2003) trust transfer theory describes how confidence in one source can extend to another when people see a connection between them. The closest example in my sample was C09. The commenter checked a group discount on the booking page, confirmed the offer, and said they planned to book for their team. What stood out to me was that the commenter explained how they verified the claim. They never said they trusted the offer because of the platform or another person’s recommendation.
+
+That example fits part of what Tangari et al. (2026) found about trust in advertising information and purchase intentions. It also leaves a question open about where the trust came from. Checking the discount directly could explain the commenter’s confidence without any transfer of trust. My coding captured whether someone expressed trust in a claim, so I could describe when trust and purchase interest appeared together. I could not establish whether trust moved from one source to another.
+
+Price also came up when people explained their decisions. In C10, the commenter wanted to book but could not afford it. A brand looking only at whether someone planned to buy could miss the difference between a person who doubts the offer and a person who wants it at a lower price. For someone managing a social media account, the distinction changes what would be useful in a reply. A link showing the terms of a discount could help someone verify an offer, while a person asking about tracking would still have a question about how their information was used.
+
+## Significance and Size
+
+Fisher’s exact test did not find a statistically significant association between expressed privacy concern and purchase position (*p* = `r sprintf("%.3f", exact_p)`). I relied on this test because the group expressing privacy concern was so small. The comparison included `r sum(joint)` comments after I excluded the unresolved privacy reference in C01.
+
+The observed association was small (Cramér’s *V* = `r sprintf("%.3f", effect)`). In practical terms, knowing whether a comment raised a privacy concern gave me little information about the purchase position expressed in that comment. The most important qualification is that the entire privacy concern group consisted of C08. There was no way to see how much people within that group differed from one another. The evidence is too limited to conclude that privacy concerns have little influence on consumer decisions in general.
+
+Aguirre et al. (2015) found that responses to personalized ads varied depending on how companies collected information. My sample could not distinguish between viewers who knew about data collection and viewers who discovered it unexpectedly. Someone could also respond to an uncomfortable ad by scrolling past it. My study would miss that reaction entirely because it depended on people leaving public comments.
+
+## Limits
+
+I originally intended to collect equal numbers of comments from Instagram ads with documented tracking disclosures. My final convenience sample included `r nrow(responses)` comments from Instagram and Facebook, and the number of comments varied across posts. I could not verify a tracking disclosure for every post. Some people may have had little reason to bring up tracking in the first place. The order in which the platforms displayed comments also affected what I could see, and posts with more sampled comments contributed more to the results.
+
+I coded every comment myself. Trust had the lowest agreement between my two pilot passes at `r agreement_pct("trust")`. In C03, I initially treated praise for the poster as a reaction to its design. On the second pass, I counted it as trust. If I applied that broader interpretation across the sample, more positive comments could count as endorsements of accuracy. That makes the finding that distrust appeared more often than trust especially sensitive to my judgment.
+
+Privacy had higher agreement at `r agreement_pct("privacy")`, but the disagreement involved the very comment my second research question depended on. I originally coded C08 as expressing concern and later coded it as accepting data use. I also changed its intrusiveness code. The original wording explicitly describes discomfort with the use of search history and interruptions, which supports the first coding. I used the original codes for the main analysis and the second pass to assess consistency. Using the second privacy code instead would have left no explicitly concerned comments to compare.
+
+A second coder could have independently reviewed the same comments before seeing my decisions. We could then have compared our codes by variable and identified the exact phrases behind each disagreement. I would start with C03 and C08 to check whether we both distinguished praise from credibility and discomfort from acceptance. In a follow-up study, I would also save the disclosure shown with each ad and ask viewers separately about their privacy concerns. That would let me compare what people say when asked directly with what they choose to mention publicly.
+# Reflection {.unnumbered}
+
+One of the biggest challenges I faced throughout this project was realizing how difficult it could be to interpret something as simple as a social media comment. Going into this study, I expected to find more people openly expressing concerns about privacy and personalized advertising. However, as I collected and coded comments, I noticed that people were more likely to discuss the product, its price, or their personal experiences with a company. One coding rule that became especially challenging involved identifying trust in advertising information. For example, someone could compliment the creativity of an advertisement without necessarily believing the claims being made. I sometimes struggled to separate those two reactions, which became more apparent when I compared my original coding decisions with my second round of coding. Another challenge was learning how to organize my data and use R to create tables, graphs, and statistical tests. I spent more time than I expected troubleshooting errors and making sure my results appeared correctly in Quarto. Although my research helped me understand how consumers publicly respond to advertisements, it could not determine whether privacy concerns actually influenced their purchasing decisions or how they felt about tracking when they did not mention it in their comments. If I were to conduct this study again, I would begin collecting comments earlier, document advertising disclosures more consistently, and collect a larger sample. I would also revise my coding definitions and work with a second coder to identify inconsistencies in how comments were interpreted. Overall, this project taught me how much the decisions made during data collection and coding can influence the conclusions a researcher is able to draw.
+# Codebook
+
+## Unit of analysis
+
+Each row represents one public comment, including its text and emojis. Keep all sentences in the same row. Use the anonymous comment ID to match coding passes. A repeated author can contribute separate comments.
+
+## Assigning codes
+
+Code the four variables independently, in the order presented below. Each receives exactly one nominal value: 0 for no expressed position, 1 for the first defined position, 2 for the opposing position, 3 for both positions, and 9 for relevant wording whose position remains unresolved. These numbers label categories. They are not intensity scores. Zero does not mean that a person lacks an attitude, and nine does not mean neutral. Do not calculate a mean of these codes.
+
+For each variable, identify the words that establish either position. If both are explicit, assign 3 even when one appears stronger. If only one is established, assign 1 or 2. Extra ambiguous wording does not erase a clear position. If neither is established, distinguish an unresolved evaluation, coded 9, from a comment that offers no position on the variable, coded 0. A comment can therefore show privacy concern and purchase interest without inconsistency.
+
+The examples below illustrate the coding rules.
+
+## Privacy concern
+
+**Variable** `privacy_concern` (nominal)
+
+Privacy concern is a stated worry or objection about personal information being collected, accessed, tracked, shared, or used for advertising. It captures responses to data practices rather than general advertising dislike.
+
+Mark references to personal data, browsing history, searches, listening, surveillance, or data sharing. Determine whether the commenter objects to these practices, explicitly accepts them, or does both. A neutral statement that tracking occurs establishes neither position.
+
+- **0** — Not expressed. Include comments without a privacy position and neutral descriptions of data practices. Exclude unresolved privacy evaluations.
+- **1** — Concern expressed. Include explicit worry, discomfort, or objection linked to personal data or tracking. Exclude annoyance without a data reference.
+- **2** — Data use accepted or concern dismissed. Include explicit acceptance of data practices or a statement that they are not concerning. Exclude mere product interest.
+- **3** — Mixed concern and acceptance. Include both a privacy objection and explicit acceptance of data use. Exclude concern combined only with wanting the product.
+- **9** — Unclassifiable. Include privacy-related questions or evaluations whose position cannot be established. Exclude neutral factual descriptions.
+
+### Examples and exceptions
+
+If a comment only asks “How did they know I wanted this?”, assign 9 unless other wording settles the privacy position. If it says “They use browsing history for ads,” assign 0. If it asks to remove an ad without mentioning data practices, assign 0 here and assess intrusiveness separately. If it expresses concern but also wants the product, do not treat the desire as acceptance of tracking.
+
+## Trust in advertising information
+
+**Variable** `ad_information_trust` (nominal)
+
+Trust is expressed confidence or doubt that the ad’s claims or offer can be believed or relied upon. Its object is the advertising information, not simply the platform, product, or brand.
+
+Mark statements that endorse or dispute the truthfulness, accuracy, reliability, or legitimacy of the focal ad’s claims or offer. Count brand or platform trust only when the commenter explicitly connects it to believing or doubting the advertised information.
+
+- **0** — Not expressed. Include product praise, brand affection, or platform criticism without an explicit credibility connection. Exclude unresolved questions about the offer’s legitimacy.
+- **1** — Trust expressed. Include explicit endorsements of the ad’s truthfulness or the offer’s credibility. Exclude liking alone.
+- **2** — Distrust expressed. Include assertions that the claims are misleading, false, unreliable, or fraudulent. Exclude requests for verification without an asserted position.
+- **3** — Mixed trust and distrust. Include endorsement of some advertised information and rejection of other information. Exclude unrelated praise combined with distrust.
+- **9** — Unclassifiable. Include unresolved credibility questions or an unclear target of a credibility evaluation. Exclude comments with no credibility content.
+
+### Examples and exceptions
+
+If a comment says “I love this brand,” assign 0. If it explicitly says the brand’s reputation makes the claims believable, assign 1. Code “Is this offer real?” as 9 and “This offer is fake” as 2. A tracking complaint alone is 0 here. If the price is described as accurate but the delivery promise as misleading, assign 3.
+
+## Perceived intrusiveness
+
+**Variable** `perceived_intrusiveness` (nominal)
+
+Perceived intrusiveness is a stated sense that an ad or its delivery interrupts activity, creates unwanted contact, or crosses personal boundaries. It can appear without a privacy concern.
+
+Mark evaluations of unwanted repetition, interruption, removal requests, unwelcome personalization, or invasion of personal space. Determine whether the focal ad is described as intrusive, explicitly welcomed or nonintrusive, or both. Mere exposure and product approval establish neither position.
+
+- **0** — Not expressed. Include neutral exposure statements and product evaluations without an assessment of ad presence. Exclude unresolved intrusion evaluations.
+- **1** — Intrusiveness expressed. Include explicit descriptions of unwanted, disruptive, excessive, or invasive ad delivery. Exclude neutral repetition reports.
+- **2** — Ad presence welcomed or intrusion rejected. Include an explicit welcome for receiving this ad or a statement that it does not bother the commenter. Exclude product approval alone.
+- **3** — Mixed intrusive and welcome presence. Include both objections to and explicit acceptance of the focal ad’s presence or delivery. Exclude general praise of relevant advertising.
+- **9** — Unclassifiable. Include intrusion-related wording whose position or referent remains unresolved. Exclude unrelated emotional reactions.
+
+### Examples and exceptions
+
+Code “This keeps showing up” as 0 unless objection is stated. Code “Stop putting this in my feed” as 1. Code “This ad is creepy” as 1 but do not assume a tracking complaint for privacy concern. If someone welcomes relevant ads generally but objects to this ad interrupting videos, assign 1. Assign 3 only when both positions concern the focal ad.
+
+## Purchase interest or reluctance
+
+**Variable** `purchase_interest` (nominal)
+
+Purchase interest or reluctance is a stated prospective desire, consideration, intention, hesitation, barrier, or refusal to buy the advertised offering. It is distinct from liking and from verified buying behavior.
+
+Mark language about wanting, considering, planning, hesitating, or refusing to buy. Explicit questions about how or where to buy count as interest. General questions, praise, and reports of past purchases do not establish a prospective purchase position by themselves.
+
+- **0** — Not expressed. Include praise, a price question alone, and past buying reports without a future position. Exclude unresolved prospective purchase language.
+- **1** — Interest expressed. Include stated desire, consideration, intention, or an explicitly buying-directed question. Exclude assumed intention based on enthusiasm.
+- **2** — Reluctance or refusal expressed. Include explicit hesitation, a barrier to buying, or refusal without expressed interest. Exclude criticism without a buying connection.
+- **3** — Mixed interest and reluctance. Include both desire or intention and a competing hesitation, barrier, or refusal. Exclude interest alone with a purely hypothetical condition.
+- **9** — Unclassifiable. Include prospective purchase wording whose position or connection to the advertised offering remains unclear. Exclude ordinary product questions.
+
+### Examples and exceptions
+
+Code “Looks amazing” and “How much?” as 0 when they stand alone. Code “Where can I buy this?” as 1. A past purchase alone is 0. Saying “I would buy another” is 1. Code “I want this, but I will not buy because of tracking” as 3 and assess privacy separately. A sale condition alone is 1. Explicitly wanting it but being unable to afford it is 3.
+
+## Ambiguous cases and coding notes
+
+Apply negation literally. “I do not trust this offer” expresses distrust. Quoted or hypothetical opinions count only when the commenter adopts them. A report that someone else called an offer fake does not automatically express the writer’s distrust. Read the full comment before assigning values, and retain all qualifying clauses rather than coding only the first sentence.
+
+Reverse literal wording for sarcasm only when an explicit marker, such as “/s,” or direct clarification establishes the reversal. If unresolved sarcasm addresses a variable but leaves its position unclear, assign 9 for that variable. Emojis may clarify an explicit statement, but a laughing or crying emoji alone does not establish concern, trust, intrusion, or buying intention. Code each variable separately rather than giving the entire row an uncertainty label.
+
+For a short reply, use the saved parent only to resolve its target. An isolated agreement word does not import all four positions from the parent. If the reply’s own wording cannot establish a relevant position, use 9 when it clearly addresses that variable and 0 otherwise. Record why context was consulted. If a comment expresses apparently conflicting positions, use 3 only when both satisfy the variable’s inclusion rules.
+
+Keep an evidence note beside each nonzero code and an ambiguous case note whenever a rule is difficult to apply. Record the comment ID, disputed variable, candidate values, relevant wording, applicable rule, final decision, and date. If the rule changes, document the reason and revisit every previously coded item affected by that change. Do not change a rule merely to make the findings match expectations.
+# References {.unnumbered}
+
+
+
+Aguirre, E., Mahr, D., Grewal, D., de Ruyter, K., & Wetzels, M. (2015). Unraveling the personalization paradox: The effect of information collection and trust-building strategies on online advertisement effectiveness. *Journal of Retailing, 91*(1), 34–49. https://doi.org/10.1016/j.jretai.2014.09.005
+
+Baek, T. H., Kim, J., & Kim, J. H. (2026). Effect of disclosing AI-generated content on prosocial advertising evaluation. *International Journal of Advertising, 45*(1), 171–192. https://doi.org/10.1080/02650487.2024.2401319
+
+Bleier, A., & Eisenbeiss, M. (2015). Personalized online advertising effectiveness: The interplay of what, when, and where. *Marketing Science, 34*(5), 669–688. https://doi.org/10.1287/mksc.2015.0930
+
+Boerman, S. C., Kruikemeier, S., & Zuiderveen Borgesius, F. J. (2017). Online behavioral advertising: A literature review and research agenda. *Journal of Advertising, 46*(3), 363–376. https://doi.org/10.1080/00913367.2017.1339368
+
+Buts, J. (2021). Targeted individuals: Personalised advertising and digital media translation. *Translation Spaces, 10*(2), 181–201. https://doi.org/10.1075/ts.20048.but
+
+Goldfarb, A., & Tucker, C. (2011). Online display advertising: Targeting and obtrusiveness. *Marketing Science, 30*(3), 389–404. https://doi.org/10.1287/mksc.1100.0583
+
+Kim, T., Barasz, K., & John, L. K. (2019). Why am I seeing this ad? The effect of ad transparency on ad effectiveness. *Journal of Consumer Research, 45*(5), 906–932. https://doi.org/10.1093/jcr/ucy039
+
+Malthouse, E. C., Hessary, Y. K., Vakeel, K. A., Burke, R., & Fudurić, M. (2019). An algorithm for allocating sponsored recommendations and content: Unifying programmatic advertising and recommender systems. *Journal of Advertising, 48*(4), 366–379. https://doi.org/10.1080/00913367.2019.1652123
+
+Stewart, K. J. (2003). Trust transfer on the World Wide Web. *Organization Science, 14*(1), 5–17. https://doi.org/10.1287/orsc.14.1.5.12810
+
+Tangari, A. H., Bui, M., Krishen, A. S., & Kemp, E. (2026). AI-driven personalization in social media advertising: How tracking awareness and eWOM homophily shape trust and consumer responses. *Psychology & Marketing, 43*(9), 2175–2192. https://doi.org/10.1002/mar.70166
+
+Tucker, C. E. (2014). Social networks, personalized advertising, and privacy controls. *Journal of Marketing Research, 51*(5), 546–562. https://doi.org/10.1509/jmr.10.0355
+
+White, T. B., Zahay, D. L., Thorbjørnsen, H., & Shavitt, S. (2008). Getting too personal: Reactance to highly personalized email solicitations. *Marketing Letters, 19*(1), 39–50. https://doi.org/10.1007/s11002-007-9027-9
+
